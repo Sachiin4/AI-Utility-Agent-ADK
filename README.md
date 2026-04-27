@@ -1,6 +1,8 @@
 # AI Utility Agent ADK
 
-Google ADK based multi-agent utility assistant with MCP-backed tools, web-grounded research, coding support, reasoning support, and a final validation layer for better answer accuracy.
+AI Utility Agent ADK is a local multi-agent assistant built with Google ADK, Gemini, and MCP. It routes every request to focused specialist agents for research, coding, reasoning, validation, and read-only guidance, then uses a final validation layer to improve factual accuracy and reduce hallucinations.
+
+The project is designed as a practical utility-agent architecture: modular tools, clear agent responsibilities, Google Search grounded research, and a CLI runner that makes the system easy to test locally.
 
 ## What It Does
 
